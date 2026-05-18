@@ -6,3 +6,6 @@ description = "Rust language detection fixture for analyzer testing"
 license = "MIT"
 
 [dependencies]
+# PROBE-SCA-001
+openssl = "0.10.29"
+chrono = "0.4.19"
