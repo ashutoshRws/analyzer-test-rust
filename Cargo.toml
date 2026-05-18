@@ -1,0 +1,8 @@
+[package]
+name = "analyzer-test-rust"
+version = "1.0.0"
+edition = "2021"
+description = "Rust language detection fixture for analyzer testing"
+license = "MIT"
+
+[dependencies]
